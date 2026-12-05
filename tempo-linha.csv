@@ -39,3 +39,9 @@ Data,Tipo,Base,Cores,Inicio,Fim,Obs
 02/12/2026,pintura,BRANCO 2016,Branco 2016,07:38,18:42,
 03/12/2026,pintura,BRANCO 2016,Branco 2016,06:56,19:49,camera sem gravacao 12h12-13h14 - sem troca
 04/12/2026,pintura,BRANCO 2016,Branco 2016,06:52,16:50,
+05/12/2026,limpeza,,,05:45,10:08,inicio = portao abrindo
+05/12/2026,pintura,BRANCO 2112,Branco 2112,10:08,11:21,
+05/12/2026,troca,,,11:21,11:40,
+05/12/2026,pintura,BRANCO 2016,Branco 2016,11:40,15:59,
+05/12/2026,troca,,,15:59,16:22,
+05/12/2026,pintura,ANOD. FOSCO,Anod. Fosco,16:22,16:55,cor a confirmar na planilha
