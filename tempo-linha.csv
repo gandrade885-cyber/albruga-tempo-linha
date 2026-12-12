@@ -50,3 +50,9 @@ Data,Tipo,Base,Cores,Inicio,Fim,Obs
 09/12/2026,pintura,PRETO F.,Preto Fosco,08:27,19:53,
 10/12/2026,pintura,PRETO F.,Preto Fosco,07:17,19:52,
 11/12/2026,pintura,PRETO F.,Preto Fosco,07:04,16:39,
+12/12/2026,limpeza,,,05:33,10:05,inicio = portao abrindo
+12/12/2026,pintura,ESCURA,Linheiro Escuro,10:05,10:14,
+12/12/2026,troca,,,10:14,10:33,
+12/12/2026,pintura,CLARA,Linheiro Light e Carvalho Light,10:33,12:37,
+12/12/2026,troca,,,12:37,13:33,
+12/12/2026,pintura,INTERMEDIARIA,Linheiro Claro e Carvalho,13:33,16:16,
